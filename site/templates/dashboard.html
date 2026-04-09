@@ -1,0 +1,19 @@
+{% extends "base.html" %} {% block content %}
+<div class="dashboard-header animate-slide-up">
+    <h1>Мои задачи</h1>
+    <p class="subtitle">Организуйте свой день продуктивно</p>
+</div>
+
+<div class="dashboard-controls animate-slide-up" style="animation-delay: 0.1s;">
+    <form id="add-task-form" class="add-task-wrapper glass-panel">
+        <input type="text" id="new-task-input" placeholder="Написать новую задачу..." required>
+        <button type="submit" class="btn-primary btn-icon">+</button>
+    </form>
+</div>
+
+<div class="tasks-container animate-slide-up" style="animation-delay: 0.2s;">
+    <div class="loader" id="task-loader"></div>
+    <ul id="task-list" class="task-list">
+    </ul>
+</div>
+{% endblock %}

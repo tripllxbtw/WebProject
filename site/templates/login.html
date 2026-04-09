@@ -1,0 +1,26 @@
+{% extends "base.html" %} {% block content %}
+<div class="auth-wrapper animate-fade-in">
+    <div class="auth-card glass-panel">
+        <h1 id="auth-title">С возвращением</h1>
+        <p class="subtitle">Войдите в свою учетную запись</p>
+
+        <form id="auth-form" class="auth-form">
+            <div class="input-group">
+                <input type="text" id="username" required placeholder=" ">
+                <label for="username">Имя пользователя</label>
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" required placeholder=" ">
+                <label for="password">Пароль</label>
+            </div>
+            <div class="error-msg" id="auth-error"></div>
+
+            <button type="submit" class="btn-primary" id="submit-btn">Войти</button>
+        </form>
+
+        <p class="toggle-auth">
+            Нет аккаунта? <span id="toggle-auth-mode">Создать</span>
+        </p>
+    </div>
+</div>
+{% endblock %}
